@@ -1,4 +1,5 @@
 import pyfiglet
+import time
 
 FONTS = ["slant", "big", "block", "doom"]
 
@@ -18,3 +19,5 @@ if font == "exit":
     exit()
 else:
     print(make_banner(title, font))
+    time.sleep(1)
+    print("Here's your banner!")
